@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gomezparawallapop-cpu.github.io/tpv-lavanderia-tintoreria-resguardos-windows/sitemap.xml
